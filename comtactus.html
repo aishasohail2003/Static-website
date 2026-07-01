@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Title -->
+    <title>Contact Us</title>
+    <link rel="icon" type="image/png" href="download.svg">
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar shadow-lg fixed-top">
+    <div class="container-fluid d-flex align-items-center justify-content-between">
+  
+      <!-- Left side: PNG Logo -->
+      <a class="navbar-brand" href="#">
+        <img src="img.png" alt="Logo" style="height: 40px;">
+      </a>
+  
+      <!-- Right side: Brand text -->
+      <div class="d-flex align-items-center">
+        <span class="fw-bold fs-4 me-3" style="color: #FFD700;">Creative Desk</span>
+      </div>
+  
+      <!-- Toggle Button for mobile -->
+      <button class="navbar-toggler ms-3" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+  
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 mb-lg-0 gap-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Our Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactus.html">Contact Us</a></li>
+  
+          <!-- Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" id="productsDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">Products</a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-lg rounded-3 border-0"
+              aria-labelledby="productsDropdown">
+              <li><a class="dropdown-item" href="product1.html">Calculator</a></li>
+              <li><a class="dropdown-item" href="product3.html">Art Supplies</a></li>
+              <li><a class="dropdown-item" href="product4.html">Markers</a></li>
+              <li><a class="dropdown-item" href="product5.html">Pencils</a></li>
+              <li><a class="dropdown-item" href="product9.html">Glue Stick</a></li>
+              <li><a class="dropdown-item" href="product7.html">Inks</a></li>
+              <li><a class="dropdown-item" href="product2.html">Notebook</a></li>
+              <li><a class="dropdown-item" href="product8.html">Color Pencils</a></li>
+              <li><a class="dropdown-item" href="product6.html">Geometry Box</a></li>
+            </ul>
+          </li>
+  
+          <!-- 🔹 Login Button (default visible, hide after login) -->
+          <li class="nav-item" id="login-btn">
+            <a class="btn btn-warning fw-bold" href="login.html">Login</a>
+          </li>
+  
+          <!-- 👤 User Profile Dropdown (hidden before login) -->
+          <li class="nav-item dropdown d-none" id="user-menu">
+            <a class="nav-link dropdown-toggle d-flex align-items-center" href="#" id="userDropdown" role="button"
+              data-bs-toggle="dropdown" aria-expanded="false">
+              <img src="user.png" alt="User" class="rounded-circle" style="height: 35px; width: 35px; object-fit: cover;">
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end shadow-lg border-0" aria-labelledby="userDropdown">
+              <li><span class="dropdown-item-text fw-bold text-white" id="username-display">Hello, User</span></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item text-danger fw-bold" href="#" id="logout-btn">Logout</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+    <!-- Main container -->
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>Fill up the form to get in touch with us. </p>
+
+        <!-- Contact form section -->
+        <div class="contact-box">
+            <!-- Left side of the form -->
+            <div class="container-left">
+                <h3>Fill the Form*</h3>
+                <!-- Form -->
+                <form id="contactForm" onsubmit="return validateForm()">
+
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Name*</label>
+                            <input type="text" id="name" placeholder="Enter your Name" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Phone*</label>
+                            <input type="text" id="phone" placeholder="+92 1234567890" required>
+                        </div>
+                    </div>
+                    
+                    <!-- Input row for Email and Subject -->
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Email*</label>
+                            <input type="email" id="email" placeholder="youremail@gmail.com" required>
+                        </div>
+
+                                            
+                    </div>
+
+                    <!-- Label for Message textarea -->
+                    <label>Message*</label>
+                    <textarea rows="10" id="message" placeholder="Enter your Message" required></textarea>
+                    <button type="submit">SEND MESSAGE</button>
+                </form>
+            </div>
+            <!-- Right side with contact information -->
+            <div class="container-right">
+                <h3>Reach Us</h3>
+                <!-- Table for contact information -->
+                <table>
+                    <tr>
+                        <td>Email: </td>
+                        <td>mujtabahasan307@gmail.com</td>
+                    </tr>
+
+                    <tr>
+                        <td>Phone: </td>
+                        <td>+92 3317776928</td>
+                    </tr>
+
+                    <tr>
+                      <td>Address: </td>
+                      <td>Aptech North Nazimabad Center<br>
+                          Block H, North Nazimabad,<br>
+                          Karachi - 74700, Pakistan</td>
+                  </tr>
+                  
+                </table>
+                
+                <!-- Map section -->
+                <div class="map">
+                    <!-- Google Map iframe -->
+                    <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.698683019335!2d67.03454877510162!3d24.926884577891034!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e5bd9d4f0e9%3A0x93a83f91b20b53a4!2sAptech%20Computer%20Education%20North%20Nazimabad%20Center!5e0!3m2!1sen!2s!4v1695813308820!5m2!1sen!2s" 
+    width="800" 
+    height="275" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+                </div>
+            </div>
+        </div>
+    </div>
+  
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
